@@ -1,0 +1,16 @@
+{
+  "discordToken": "",
+  "guildId": "",
+  "apiUrl": "http://127.0.0.1:27021",
+  "wsUrl": "ws://127.0.0.1:27022/api/v1/events",
+  "apiToken": "",
+  "logChannelId": "",
+  "chatChannelId": "",
+  "adminRoleIds": [],
+  "ignoreActions": ["Command"],
+  "showJoinLeave": true,
+  "relayToGame": true,
+  "relayPrefix": "[Discord]",
+  "allowRawCommand": false,
+  "registerCommands": true
+}

@@ -1,0 +1,29 @@
+{
+  "serverExecutable": "C:\\Servers\\MyGame\\MyGameServer.exe",
+  "serverArgs": ["-log", "-port=7777"],
+  "workingDir": "C:\\Servers\\MyGame",
+  "logFile": "server.log",
+  "rcon": {
+    "host": "127.0.0.1",
+    "port": 27020,
+    "passwordEnv": "SERVERADMINCORE_RCON_PASSWORD"
+  },
+  "restartExitCode": 3,
+  "crashBackoffSeconds": [5, 30, 120],
+  "maxCrashesInRow": 5,
+  "stableSeconds": 300,
+  "stopTimeoutSeconds": 90,
+  "restartWarningSeconds": 300,
+  "schedule": [
+    { "time": "04:00" },
+    { "time": "12:00", "days": ["sun"], "update": true }
+  ],
+  "steam": {
+    "steamCmdPath": "C:\\steamcmd\\steamcmd.exe",
+    "appId": "000000",
+    "installDir": "C:\\Servers\\MyGame",
+    "validate": true,
+    "updateOnStart": false,
+    "updateOnRestart": false
+  }
+}

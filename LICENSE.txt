@@ -1,0 +1,11 @@
+ServerAdminCore Tools - License
+
+Copyright (c) 2026 eelDev. All rights reserved.
+
+These terms apply to the programs watchdog, discordbot and panel and the documentation in this package (the "Software").
+
+1. You may use the Software free of charge, for personal and commercial purposes, on any number of servers.
+2. You may redistribute the unmodified package, including this license, free of charge. You may not sell the Software or include it in a paid product.
+3. You may not reverse engineer, decompile or modify the Software, except where the law allows it despite this restriction.
+4. The Software is provided "as is", without warranty of any kind. The author is not liable for any damage or loss that results from its use.
+5. Third-party components are covered by their own licenses, listed in THIRD-PARTY-NOTICES.txt.
